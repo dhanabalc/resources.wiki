@@ -6,4 +6,4 @@ _As a result, these heroes also can never take a real vacation. I remember being
 
 _If you’ve ever been on call to manage a production system, you might recognize that pattern. Hero culture is terrible. It’s not good for the company. It’s not good for the hero (it leads to savage burnout). It’s horribly discouraging for every engineer who comes along later and feels they have no chance of ever being the “best” debugger unless a more senior engineer leaves. That pattern is completely unnecessary. But most important, it doesn’t scale."_
 
-- Charity Majors,  Observability Engineering.
+-Charity Majors,  Observability Engineering.

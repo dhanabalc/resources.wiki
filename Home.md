@@ -16,10 +16,10 @@ _Rather than relying on intricate knowledge and a catalog of outages locked up i
 
 _"There is no easy formula for real leadership (if there were we would see a lot more of it), but it seems clear that the following elements always need to be present:_
 
-* _Clear articulation of a direction_
-* _Frank admission of short-term pain_
-* _Follow-up_
-* _Follow-up_
-* _Follow-up"_
+1. _Clear articulation of a direction_
+2. _Frank admission of short-term pain_
+3. _Follow-up_
+4. _Follow-up_
+5. _Follow-up"_
 
 -Tom DeMarco in [Slack](https://www.amazon.com/Slack-Getting-Burnout-Busywork-Efficiency/dp/B00DEKLFFC/)
